@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.MukundaKatta/agentsnap",
+  "description": "MCP server: snapshot tests for tool-call traces. Capture, normalize, and diff agent tool-use traces to catch silent regressions.",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/MukundaKatta/agentsnap-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://github.com/MukundaKatta/agentsnap-mcp",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@mukundakatta/agentsnap-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
